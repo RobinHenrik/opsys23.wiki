@@ -1,3 +1,4 @@
+```
 #$nr:	küsimuse number
 #$param: mis parameetriga tegemist (võimalikult lühidalt)
 #$sisu:	väljastatav sisu
@@ -65,3 +66,4 @@ $ajakulu = ($aegL - $aegA)
 Valjasta "*" "TEHTUD" "$ajakulu`n`n"
 
 Stop-Transcript
+```
