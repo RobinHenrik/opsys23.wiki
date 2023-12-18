@@ -1,4 +1,5 @@
-Olulisemad käsud/käsu osad:
+Olulisemad käsud/käsu osad: 
+
 function Valjasta:
 Defineerib PowerShelli funktsiooni nimega Valjasta, millel on kolm parameetrit: $nr, $param, ja $sisu.
 Kontrollib, kas $sisu on null, massiiv või muu tüüp ning genereerib vastavalt sellele väljundirea.
