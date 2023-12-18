@@ -1,3 +1,15 @@
+Olulisemad käsud/käsu osad:
+function Valjasta:
+Defineerib PowerShelli funktsiooni nimega Valjasta, millel on kolm parameetrit: $nr, $param, ja $sisu.
+Kontrollib, kas $sisu on null, massiiv või muu tüüp ning genereerib vastavalt sellele väljundirea.
+
+Start-Transcript -Path $failiTee -Append:
+Alustab transkriptsiooni, salvestades kõik skripti väljundid tekstifaili.
+Append valik tagab, et olemasolevat faili jätkatakse.
+
+Stop-Transcript: Lõpetab transkriptsiooni.
+
+
 ```
 #$nr:	küsimuse number
 #$param: mis parameetriga tegemist (võimalikult lühidalt)
